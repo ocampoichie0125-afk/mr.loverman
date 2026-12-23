@@ -4,63 +4,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mr. Loverman.exe</title>
+    <meta name="theme-color" content="#030704">
+    <title>MR. LOVERMAN.exe</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="background-glow"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
 
-    <main class="visualizer">
+    <main class="container">
 
-        <header>
-            <span class="logo">MR. LOVERMAN.exe</span>
-            <span class="status">● SYSTEM ONLINE</span>
+        <header class="topbar">
+            <div class="brand">
+                <span class="heart-icon">♥</span>
+                MR. LOVERMAN<span class="extension">.exe</span>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
         </header>
 
         <section class="terminal">
-            <div class="terminal-info">
-                <span>root@loverman:~</span>
+            <div class="terminal-bar">
+                <div class="window-dots">
+                    <i></i><i></i><i></i>
+                </div>
+                <span>heart/breakdown.js</span>
                 <span id="clock">00:00</span>
             </div>
 
-            <div id="code-display">
-                <div class="line">initializing memories...</div>
+            <div class="terminal-content">
+                <div class="prompt">root@loverman:~$ execute feelings</div>
+
+                <div id="code-display" aria-live="polite">
+                    <div class="line">initializing memories...</div>
+                </div>
+
+                <div class="cursor-row">
+                    <span class="cursor">_</span>
+                </div>
             </div>
 
-            <div class="cursor">_</div>
+            <div class="terminal-footer">
+                <span>UTF-8</span>
+                <span>JAVASCRIPT</span>
+                <span>♥ HEART.EXE</span>
+            </div>
         </section>
 
-        <section class="music-player">
-            <div class="song-info">
-                <div>
-                    <h2>Mr. Loverman</h2>
-                    <p>Ricky Montgomery</p>
-                </div>
-                <span class="heart">♥</span>
-            </div>
-
-            <audio id="song" preload="metadata"></audio>
-      
-            <div class="progress-container">
-                <span id="current-time">0:00</span>
-                <input type="range" id="progress"
-                       min="0" max="100" value="0">
-                <span id="duration">0:00</span>
-            </div>
-
-            <div class="controls">
-                <button id="restart">↺</button>
-                <button id="play-button">▶</button>
-                <button id="mute">♫</button>
-            </div>
+        <section class="controls">
+            <button id="play-button" aria-label="Pause animation">Ⅱ</button>
+            <button id="restart-button" aria-label="Restart animation">↻</button>
+            <span id="play-status">PLAYING AUTOMATICALLY</span>
         </section>
 
         <footer>
             <span>HEART STATUS: UNRESOLVED</span>
             <span>LOOP: INFINITE ♥</span>
         </footer>
+
+        <div class="bottom-message">
+            made with feelings that never compiled.
+        </div>
 
     </main>
 
