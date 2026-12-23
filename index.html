@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Loverman.exe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="visualizer">
+
+        <header>
+            <span class="logo">MR. LOVERMAN.exe</span>
+            <span class="status">● SYSTEM ONLINE</span>
+        </header>
+
+        <section class="terminal">
+            <div class="terminal-info">
+                <span>root@loverman:~</span>
+                <span id="clock">00:00</span>
+            </div>
+
+            <div id="code-display">
+                <div class="line">initializing memories...</div>
+            </div>
+
+            <div class="cursor">_</div>
+        </section>
+
+        <section class="music-player">
+            <div class="song-info">
+                <div>
+                    <h2>Mr. Loverman</h2>
+                    <p>Ricky Montgomery</p>
+                </div>
+                <span class="heart">♥</span>
+            </div>
+
+            <audio id="song" src="songs/mr-loverman.mp3"
+                   preload="metadata"></audio>
+
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+                <input type="range" id="progress"
+                       min="0" max="100" value="0">
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="restart">↺</button>
+                <button id="play-button">▶</button>
+                <button id="mute">♫</button>
+            </div>
+        </section>
+
+        <footer>
+            <span>HEART STATUS: UNRESOLVED</span>
+            <span>LOOP: INFINITE ♥</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
