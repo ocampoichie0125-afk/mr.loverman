@@ -7,7 +7,6 @@
 
 :root {
     --green: #39ff72;
-    --dark-green: #0bff50;
     --background: #030704;
 }
 
@@ -115,80 +114,6 @@ header, footer {
     animation: blink 0.8s infinite;
 }
 
-.music-player {
-    padding: 25px;
-    background: #07130b;
-    border: 1px solid #39ff7250;
-    box-shadow: 0 0 20px #39ff7210;
-}
-
-.song-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.song-info h2 {
-    font-size: 20px;
-    text-shadow: 0 0 10px var(--green);
-}
-
-.song-info p {
-    margin-top: 6px;
-    color: #6caa7c;
-    font-size: 13px;
-}
-
-.heart {
-    font-size: 30px;
-    animation: heartbeat 1s infinite;
-}
-
-.progress-container {
-    display: flex;
-    gap: 12px;
-    align-items: center;
-    margin-top: 25px;
-    font-size: 11px;
-}
-
-#progress {
-    flex: 1;
-    accent-color: var(--green);
-    cursor: pointer;
-}
-
-.controls {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 20px;
-}
-
-.controls button {
-    background: transparent;
-    border: 1px solid var(--green);
-    color: var(--green);
-    border-radius: 50%;
-    width: 42px;
-    height: 42px;
-    font-size: 17px;
-    cursor: pointer;
-    box-shadow: 0 0 10px #39ff7230;
-    transition: 0.3s;
-}
-
-.controls button:hover {
-    background: var(--green);
-    color: black;
-    box-shadow: 0 0 25px var(--green);
-}
-
-#play-button {
-    width: 55px;
-    height: 55px;
-}
-
 footer {
     color: #4caa6a;
     margin-top: 25px;
@@ -210,10 +135,6 @@ footer {
 
 @keyframes blink {
     50% { opacity: 0; }
-}
-
-@keyframes heartbeat {
-    50% { transform: scale(1.25); }
 }
 
 @keyframes breathe {
